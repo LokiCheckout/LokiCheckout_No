@@ -6,6 +6,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.0.1] - 03 December 2026
+### Fixed
+- Changed the Norwegian shipping address label from “Postal code” to “Postcode”.
+
 ## [1.0.0] - 27 November 2026
 ### Added
 - Initial release: Norway-specific add-on for Loki Checkout
@@ -15,4 +19,3 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Fixed
 - Use the new address-specific and country-specific layout handles
-
