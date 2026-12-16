@@ -12,7 +12,11 @@
         "php": ">=8.2 <8.6"
     },
     "require-dev": {
-        "giorgiosironi/eris": "^1.0"
+        "giorgiosironi/eris": "^1.0",
+        "loki/magento2-components": "^2.10",
+        "magento/module-checkout": "^100.4",
+        "magento/module-quote": "^101.2",
+        "phpunit/phpunit": "^10.5 || ^12.0"
     },
     "license": "OSL-3.0",
     "autoload": {
